@@ -670,6 +670,20 @@
       ]
     },
     {
+      "name": "intentionalclose",
+      "fixtype": 1,
+      "fix": "YOU LITERALLY INSTALLED A MOD THAT CLOSES THE GAME WHEN IT OPENS.\nRemove \"Mod That Closes The Game When It Opens\".",
+      "causes": [
+        {
+          "method": "contains",
+          "value": "modthatclosesthegamewhenitopens"
+        },
+        {
+          "method": "contains",
+          "value": "net.fabricmc.loader.api.EntrypointException: Exception while loading entries for entrypoint 'main' provided by 'id'"
+        }
+      ]
+    {
       "fixtype": 1,
       "fix": "XanderLib encountered an issue whilst installing.\nTry to update mods that use it, such as EvergreenHUD.",
       "causes": [
